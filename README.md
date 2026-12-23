@@ -1,86 +1,59 @@
-<h1 align="center">Hi, I'm Joe 👋</h1>
-<h3 align="center">I build AI-powered products.</h3>
+# Hi, I'm Joe Letner
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-149ECA?logo=react&logoColor=white" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white" alt="Claude">
-</p>
+**Software Developer | AI Solutions Engineer | Technology Consultant | Educator**
 
-<p align="center">
-  <img src="assets/acc-agent-banner.png" alt="AI Code Coach — the tutor that never writes your code for you" width="100%">
-</p>
+I build software that solves real operational and business problems, combining full-stack development, applied AI, data engineering, enterprise automation, and solution architecture.
 
----
+My background in operations leadership, consulting, and teaching software development shapes how I approach engineering: understand the problem first, design for the people using the system, and verify that the solution works.
 
-## 🤖 AI Code Coach Agent &nbsp;<sub>🚧 in active development</sub>
+## Featured engineering case studies
 
-An **AI teaching agent that takes a total beginner and turns them into a self-sufficient developer** — someone who can read, write, and explain their own code without an AI writing it for them. It reads what you write, grades it against a real rubric, tracks what you've *actually* mastered, and picks the next lesson from the evidence. A personal tutor that observes, explains, and points the way — but makes **you** write every line.
+### [Intelligent Data Classification Engine](https://github.com/jrletner/intelligent-data-classification-case-study)
 
-Built as an adaptive curriculum that runs inside a real terminal, so it can create files, run your code, and read your git and test output the way a mentor sitting next to you would.
+[![Intelligent Data Classification Engine](https://raw.githubusercontent.com/jrletner/intelligent-data-classification-case-study/main/assets/banner.svg)](https://github.com/jrletner/intelligent-data-classification-case-study)
 
-**The point: you come in a beginner and leave able to build on your own — you actually learn to write code, not watch an AI do it for you.**
+Hybrid classification, term-based matching, vector embeddings, semantic search, confidence scoring, human validation, deterministic lookup, and data dictionaries. Includes architectural trade-offs and a planned transition to a serverless web architecture.
 
-> 📖 **[Read the full case study →](https://github.com/jrletner/ai-code-coach-case-study)** — the design, the pedagogy encoded as enforceable rules, and the file-based architecture.
+### [Agentic Harness Engineering](https://github.com/jrletner/agentic-harness-engineering-case-study)
 
-### What it does
+[![Agentic Harness Engineering](https://raw.githubusercontent.com/jrletner/agentic-harness-engineering-case-study/main/assets/banner.svg)](https://github.com/jrletner/agentic-harness-engineering-case-study)
 
-<p align="center">
-  <img src="assets/acc-capabilities.png" alt="Twelve capabilities at a glance: never ghostwrites, four-beat loop, evidence-based mastery, advancement gates, reads docs with you, no outdated tutorials, bends to how you learn, spaced repetition, learner guardrails, taught to job demand, git in your hands, 16-module curriculum" width="100%">
-</p>
+A practical exploration of structured agentic development: planning, context budgets, research-only subagents, implementation ownership, verification, session handoffs, reusable skills, and MCP. Documents a 30-session application refactor and distinguishes practiced methods from proposed extensions.
 
-<details>
-<summary><strong>Read the detail on each →</strong></summary>
+### [AI Code Coach](https://github.com/jrletner/ai-code-coach-case-study)
 
-<br>
+[![AI Code Coach](assets/acc-agent-banner.png)](https://github.com/jrletner/ai-code-coach-case-study)
 
-- **🚫 Never ghostwrites — a hard constraint.** The agent will not complete, fill in, or hand over a single line of your code. Mid-exercise help explains the *concept* with a worked example in a **different** domain and different variable names, so the answer can't leak. The real solution appears only in the post-submission review — and trying to fish for it by leaving learn mode doesn't work either.
+An adaptive coding tutor in active development that teaches students to write their own code. Its instruction-driven architecture uses a four-beat teaching loop, evidence-based grading, mastery gates, learner state, and live documentation retrieval.
 
-- **🎓 A four-beat teaching loop.** Every lesson runs **Tell → Show → You Do → I Check**: teach from first principles (jargon defined before use), show a runnable, commented example in a *different* scenario than the exercise, hand you a blank file to write yourself, then run your code and grade the real output against the requirement — because "it ran" is never the same as "it's correct."
+## Technical capabilities
 
-- **📊 Evidence-based mastery tracking.** Every skill is scored on a 0–100 rubric (Correctness · Tests · Standards · Readability · Concept grasp) and moved through `not started → learning → practiced → mastered` only on objective evidence: a skill is *mastered* only after **two clean, un-hinted reps on separate, spaced occasions.** No self-certification.
+| Area | Technologies and practices |
+| --- | --- |
+| Full-stack development | JavaScript, TypeScript, React, Angular, Next.js, Vite, Node.js, Express, Tailwind CSS, HTML, CSS |
+| AI & applied machine learning | OpenAI, Claude, Vercel AI SDK, embeddings, vector search, semantic retrieval, ranking, confidence scoring, human-in-the-loop workflows |
+| Agentic engineering | Claude Code, GitHub Copilot, MCP, instruction design, context engineering, reusable skills, agent orchestration, verification and state continuity |
+| Cloud & integration | Azure Functions, Azure App Service, Azure SQL, Microsoft Entra ID, OAuth, service principals, REST APIs, Microsoft Graph, SharePoint REST |
+| Enterprise automation | Power Apps (Canvas, model-driven and code apps), Power Automate, Dataverse, SharePoint Online, Office Scripts, Microsoft 365 |
+| Data & analytics | SQL, PostgreSQL, MongoDB, Drizzle ORM, Python, DuckDB, Power BI, DAX, Power Query, data profiling, mapping and data dictionaries |
+| Engineering practices | Requirements discovery, system design, modularization, incremental modernization, API integration, testing, deployment, documentation and code review |
 
-- **🚦 Advancement gates that won't let you skip.** You move past a lesson only when you score ≥ 60 **and** have no blocking skills still below `practiced`. Weak areas trigger targeted re-teaching in a fresh scenario; proven strength triggers acceleration — compress drills, offer a test-out. The pace adapts in **both** directions.
+## How I approach engineering
 
-- **🔬 Reads the docs *with* you, not *for* you.** Every library lesson teaches you to decode a real VS Code hover signature into plain English yourself — token by token, rating your own confidence — so your reliance on AI drops instead of growing.
+- **Start with the problem.** Translate operational needs into requirements and design for the workflow, not just the technology.
+- **Use the right tool for the job.** Combine deterministic logic, automation, and AI where each brings the most value.
+- **Engineer for maintainability.** Establish clear responsibilities, interfaces, and ownership; modernize incrementally when appropriate.
+- **Build with verification in mind.** Use testable milestones, evidence-based checks, and human review for consequential decisions.
+- **Share knowledge.** I teach developers, mentor through real code, review implementations, and document architecture and decisions.
 
-- **📡 No more outdated tutorials. No more deprecated APIs.** Before any library lesson, the current API is pulled *live* from the official docs via **Context7 (MCP)** and pinned to the non-deprecated version — package names verified too, not just methods. You learn the framework as it exists today, not as some three-year-old blog post remembers it.
+## Teaching and developer education
 
-- **🎚️ Don't like how a lesson lands? Just say so.** Tell the agent how you learn best — visual-first, terse, more examples, slower steps, a different analogy — and it adapts its style, depth, and pace on the fly. The lesson bends to you, not the other way around.
+- [FE_Lectures](https://github.com/jrletner/FE_Lectures): live-coded frontend lessons and learning resources.
+- [react_todo](https://github.com/jrletner/react_todo): a full-stack teaching reference using React, TypeScript, Node.js, Express, and MongoDB.
+- [vanilla_js_todo](https://github.com/jrletner/vanilla_js_todo): JavaScript fundamentals, DOM manipulation, fetch, state, and CRUD without a frontend framework.
 
-- **📈 Spaced-repetition + adaptive drills.** Standing commands — `drill me`, `leet me`, `test your skills` — pull what's *due* from a spacing schedule and weight toward your current weak spots. A read-only `how am I doing?` gives an honest snapshot of scores, gaps, and what's next, any time.
+## Connect
 
-- **🛡️ Learner guardrails that watch for trouble.** Silent detectors for frustration, copy-paste / AI-submitted work (met with "walk me through line N"), perfectionism (every task is time-boxed), and vocabulary gaps — each one changes *how* the agent teaches on the fly.
+[LinkedIn](https://www.linkedin.com/in/joe-letner-4a37ba99/) · [Email](mailto:jrletner@gmail.com)
 
-- **💼 Taught to what employers are actually hiring for.** A `market check` command pulls live signal from the Stack Overflow Survey, HN "Who is Hiring," roadmap.sh, and LinkedIn job listings, then maps your skills against what AI-app roles are actually hiring for — and weights the curriculum's depth toward high-demand, within-stack skills. You learn where the job market spends its time, not what's merely fashionable.
-
-- **✋ Git stays in your hands.** You run every git command yourself (`git init`, `add`, `commit`, `switch`, `merge`); the agent teaches and verifies but never commits for you. Every submission is your own commit on a feature branch.
-
-- **🗺️ A 16-module curriculum to employment-ready.** A fixed dependency ladder from JavaScript and Git fundamentals through TypeScript, React, full-stack Next.js, databases, auth, testing, security, and CI/CD — ending in a three-app AI portfolio (LLM apps, RAG, and agents) and interview readiness in the AI niche. You ship your first live page in week one.
-
-</details>
-
-<p align="center">
-  <img src="assets/acc-teaching-loop.png" alt="The four-beat teaching loop: Tell, Show, You Do, I Check" width="100%">
-</p>
-<p align="center"><em>The method: write it yourself first, get coached (never corrected), advance only on evidence.</em></p>
-
-## 🧰 Tech I work with
-
-**Frontend** — React · Next.js · TypeScript · Tailwind · shadcn/ui
-**Backend** — Node · Drizzle ORM · Postgres · MongoDB
-**AI** — Vercel AI SDK · Claude · LLM app architecture · prompt engineering
-
-## 🛠 Projects
-
-A few of the repos I also use to teach people to code:
-
-- **[FE_Lectures](https://github.com/jrletner/FE_Lectures)** — Live-coded front-end lessons. *6 student forks.*
-- **[react_todo](https://github.com/jrletner/react_todo)** — Full-stack reference app: React + TypeScript + Node/Express + MongoDB.
-- **[vanilla_js_todo](https://github.com/jrletner/vanilla_js_todo)** — Framework-free JS fundamentals: DOM, fetch, state, CRUD from scratch.
-
-## 📫 Connect
-
-✉️ jrletner@gmail.com &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/joe-letner-4a37ba99/)
+*The case studies document generalized engineering approaches and design decisions. They do not distribute private application code or operational data. Planned enhancements are identified separately from completed work.*
