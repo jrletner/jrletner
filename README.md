@@ -8,23 +8,47 @@ My background in operations leadership, consulting, and teaching software develo
 
 ## Featured engineering case studies
 
-### [Intelligent Data Classification Engine](https://github.com/jrletner/intelligent-data-classification-case-study)
+### AI and agentic engineering
+
+#### [Intelligent Data Classification Engine](https://github.com/jrletner/intelligent-data-classification-case-study)
 
 [![Intelligent Data Classification Engine](https://raw.githubusercontent.com/jrletner/intelligent-data-classification-case-study/main/assets/banner.svg)](https://github.com/jrletner/intelligent-data-classification-case-study)
 
 Hybrid classification, term-based matching, vector embeddings, semantic search, confidence scoring, human validation, deterministic lookup, and data dictionaries. Includes architectural trade-offs and a planned transition to a serverless web architecture.
 
-### [Agentic Harness Engineering](https://github.com/jrletner/agentic-harness-engineering-case-study)
+#### [Agentic Harness Engineering](https://github.com/jrletner/agentic-harness-engineering-case-study)
 
 [![Agentic Harness Engineering](https://raw.githubusercontent.com/jrletner/agentic-harness-engineering-case-study/main/assets/banner.svg)](https://github.com/jrletner/agentic-harness-engineering-case-study)
 
 A practical exploration of structured agentic development: planning, context budgets, research-only subagents, implementation ownership, verification, session handoffs, reusable skills, and MCP. Documents a 30-session application refactor and distinguishes practiced methods from proposed extensions.
 
-### [AI Code Coach](https://github.com/jrletner/ai-code-coach-case-study)
+#### [AI Code Coach](https://github.com/jrletner/ai-code-coach-case-study)
 
 [![AI Code Coach](assets/acc-agent-banner.png)](https://github.com/jrletner/ai-code-coach-case-study)
 
 An adaptive coding tutor in active development that teaches students to write their own code. Its instruction-driven architecture uses a four-beat teaching loop, evidence-based grading, mastery gates, learner state, and live documentation retrieval.
+
+### Enterprise automation and governance
+
+#### [Configurable Contract Reminder Engine](https://github.com/jrletner/configurable-contract-reminder-engine-case-study)
+
+[![Configurable Contract Reminder Engine](https://raw.githubusercontent.com/jrletner/configurable-contract-reminder-engine-case-study/main/assets/banner.svg)](https://github.com/jrletner/configurable-contract-reminder-engine-case-study)
+
+Configuration-driven reminder scheduling, validated dynamic email templates, eligibility rules, automation controls, and lifecycle transitions using Power Apps, Power Automate, and SharePoint.
+
+#### [Enterprise Automation Control Center](https://github.com/jrletner/enterprise-automation-control-center-case-study)
+
+[![Enterprise Automation Control Center](https://raw.githubusercontent.com/jrletner/enterprise-automation-control-center-case-study/main/assets/banner.svg)](https://github.com/jrletner/enterprise-automation-control-center-case-study)
+
+Centralized automation governance through breaker controls, security group administration, configuration management, and controlled enterprise integrations.
+
+### Data engineering and migration
+
+#### [Data Migration Readiness](https://github.com/jrletner/data-migration-readiness-case-study)
+
+[![Data Migration Readiness](https://raw.githubusercontent.com/jrletner/data-migration-readiness-case-study/main/assets/banner.svg)](https://github.com/jrletner/data-migration-readiness-case-study)
+
+Source inventory, profiling, data dictionaries, source-to-target mapping, requirements discovery, and a custom CLI designed to keep sensitive data from being passed directly to an LLM.
 
 ## Technical capabilities
 
@@ -34,8 +58,8 @@ An adaptive coding tutor in active development that teaches students to write th
 | AI & applied machine learning | OpenAI, Claude, Vercel AI SDK, embeddings, vector search, semantic retrieval, ranking, confidence scoring, human-in-the-loop workflows |
 | Agentic engineering | Claude Code, GitHub Copilot, MCP, instruction design, context engineering, reusable skills, agent orchestration, verification and state continuity |
 | Cloud & integration | Azure Functions, Azure App Service, Azure SQL, Microsoft Entra ID, OAuth, service principals, REST APIs, Microsoft Graph, SharePoint REST |
-| Enterprise automation | Power Apps (Canvas, model-driven and code apps), Power Automate, Dataverse, SharePoint Online, Office Scripts, Microsoft 365 |
-| Data & analytics | SQL, PostgreSQL, MongoDB, Drizzle ORM, Python, DuckDB, Power BI, DAX, Power Query, data profiling, mapping and data dictionaries |
+| Enterprise automation | Power Apps (Canvas, model-driven and code apps), Power Automate, Dataverse, SharePoint Online, Office Scripts, Microsoft 365, configuration-driven workflows and breaker controls |
+| Data & analytics | SQL, PostgreSQL, MongoDB, Drizzle ORM, Python, DuckDB, Power BI, DAX, Power Query, data profiling, source-to-target mapping, data dictionaries, privacy-conscious CLI workflows |
 | Engineering practices | Requirements discovery, system design, modularization, incremental modernization, API integration, testing, deployment, documentation and code review |
 
 ## How I approach engineering
